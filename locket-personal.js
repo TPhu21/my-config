@@ -1,8 +1,4 @@
-// ============================================================
-// Locket Remote Config Rewrite
-// Dùng cho: Loon / Quantumult X / Surge / Shadowrocket
-// cre dinhduyvinh09
-// ============================================================
+
 
 var ua = $request.headers["User-Agent"] || $request.headers["user-agent"] || "";
 var obj = JSON.parse($response.body);
@@ -20,7 +16,7 @@ if (ua.includes("Locket")) {
             camera_roll: "enabled",
             camera_theme: "enabled",
             locket_views: "enabled",
-           // long_captions: "enabled",
+            long_captions: "enabled",
             longer_video: "enabled",
             unlimited_friends: "enabled",
             priority_support: "enabled",
@@ -95,7 +91,7 @@ if (ua.includes("Locket")) {
     // ============================================================
     // 3. CAMERA, VIDEO, FILTERS & UPLOAD QUALITY
     // ============================================================
-    var MY_VIDEO_DURATION = 2.0;
+    var MY_VIDEO_DURATION = 60.0;
     
     var cameraConfig = {
         gold_max_duration: MY_VIDEO_DURATION,
@@ -184,7 +180,7 @@ if (ua.includes("Locket")) {
         max_file_size: "104857600",
         max_upload_bytes: "104857600",
         video_quality_mbps: "0.5",
-     //   video_sound_enabled: "true",
+        video_sound_enabled: "true",
         microphone_enabled: "true",
         camera_microphone_enabled: "true",
         audio_session_deactivation_enabled: "true",
@@ -300,8 +296,8 @@ if (ua.includes("Locket")) {
         widget_last_sent_indicator: "false",
         widget_sync_token_reload_mode: "clearTokenNever",
         widget_frame_event: JSON.stringify({
-            uid: "wukong2",
-            url: "https://i.postimg.cc/HLVhNL9F/0d22da63-3607-479c-a0a6-228e39f949b9.png",
+            uid: "wukong3",
+            url: "https://i.postimg.cc/7Z6PSyPs/230ea64e-0cc4-4264-9960-8ebea6b64c24.png",
             use_local_time_zone: true,
             placement: "below",
             start_at: "2020-01-01T00:00:00",
