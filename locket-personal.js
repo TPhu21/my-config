@@ -55,7 +55,7 @@ if (ua.includes("Locket")) {
                 {
                     title: "Success...",
                     body: "private custom",
-                    
+                    url:"https://i.postimg.cc/cC0pyMVK/921420109-1673872701070992-164594379675014469-n.jpg"
                 
                 }
             ],
@@ -607,44 +607,7 @@ if (ua.includes("Locket")) {
                                                     "type": "static_content"
                                             }
                                     },
-                                    {
-                                            "overlay_id": "caption:cu",
-                                            "source": "remote",
-                                            "caption": {
-                                                    "background": {
-                                                            "colors": [
-                                                                    "#FFD6A5",
-                                                                    "#FFF1A8",
-                                                                    "#FFC4D6"
-                                                            ]
-                                                    },
-                                                    "max_lines": 1,
-                                                    "text": "Cu 🐎",
-                                                    "text_color": "#633B24",
-                                                    "type": "static_content"
-                                            }
-                                    },
-                                    {
-                                            "overlay_id": "caption:tuat",
-                                            "source": "remote",
-                                            "caption": {
-                                                    "background": {
-                                                            "colors": [
-                                                                    "#2C1A0E",
-                                                                    "#5D4037",
-                                                                    "#D7A86E"
-                                                            ]
-                                                    },
-                                                    "icon": {
-                                                            "data": "🐕",
-                                                            "type": "emoji"
-                                                    },
-                                                    "max_lines": 1,
-                                                    "text": "Tuất",
-                                                    "text_color": "#FFFFFFE6",
-                                                    "type": "static_content"
-                                            }
-                                    },
+                                    
                                     {
                                             "overlay_id": "caption:wedding_time",
                                             "source": "remote",
@@ -920,520 +883,211 @@ if (ua.includes("Locket")) {
                                                     "text_color": "#FFFFFFE6",
                                                     "type": "static_content"
                                             }
-                                    }
+                                    },
+                             
+                            {
+                                "overlay_id": "caption:photo_cu",
+                                "source": "remote",
+                                "caption": {
+                                    "background": {
+                                        "colors": [
+                                            "#FFD99B",
+                                            "#FEDB9C",
+                                            "#FFCFB9",
+                                            "#FFC9CA"
+                                        ]
+                                    },
+                                    "max_lines": 1,
+                                    "text": "Cu 🐎",
+                                    "text_color": "#633B24",
+                                    "type": "static_content"
+                                }
+                            },
+                            {
+                                "overlay_id": "caption:photo_tuat",
+                                "source": "remote",
+                                "caption": {
+                                    "background": {
+                                        "colors": [
+                                            "#3D231A",
+                                            "#7D5B4B",
+                                            "#AA7752",
+                                            "#C5905B"
+                                        ]
+                                    },
+                                    "icon": {
+                                        "data": "🐕",
+                                        "type": "emoji"
+                                    },
+                                    "max_lines": 1,
+                                    "text": "Tuất",
+                                    "text_color": "#FFFFFFE6",
+                                    "type": "static_content"
+                                }
+                            },
+                            {
+                                "overlay_id": "caption:photo_snake_vibes",
+                                "source": "remote",
+                                "caption": {
+                                    "background": {
+                                        "colors": [
+                                            "#008730",
+                                            "#068F36",
+                                            "#34A54B",
+                                            "#39B658"
+                                        ]
+                                    },
+                                    "icon": {
+                                        "data": "🐍",
+                                        "type": "emoji"
+                                    },
+                                    "max_lines": 1,
+                                    "text": "Snake Vibes",
+                                    "text_color": "#FFFFFFE6",
+                                    "type": "static_content"
+                                }
+                            },
+                            {
+                                "overlay_id": "caption:photo_du_an_ma",
+                                "source": "remote",
+                                "caption": {
+                                    "background": {
+                                        "colors": [
+                                            "#29383E",
+                                            "#2F3843",
+                                            "#3A535D",
+                                            "#3F5565"
+                                        ]
+                                    },
+                                    "icon": {
+                                        "data": "👻",
+                                        "type": "emoji"
+                                    },
+                                    "max_lines": 1,
+                                    "text": "dự án ma",
+                                    "text_color": "#FFFFFFE6",
+                                    "type": "static_content"
+                                }
+                            },
+                            {
+                                "overlay_id": "caption:love_vietnam",
+                                "source": "remote",
+                                "alt_text": "Tôi yêu Việt Nam",
+                                "caption": {
+                                    "background": {
+                                        "image": {
+                                            "type": "image",
+                                            "data": "star_sign_background",
+                                            "source": "local"
+                                        },
+                                        "colors": [
+                                            "#ED0002",
+                                            "#C73B3F",
+                                            "#EF0000",
+                                            "#EE0305"
+                                        ]
+                                    },
+                                    "icon": {
+                                        "type": "image",
+                                        "data": "https://storage.googleapis.com/locket-public/journal_calendar_assets/holiday_indicators/valentines_indicator%403x.png",
+                                        "source": "url"
+                                    },
+                                    "max_lines": 1,
+                                    "text": "Tôi yêu Việt Nam",
+                                    "text_color": "#FFFF00",
+                                    "type": "static_content"
+                                }
+                            },
+                            {
+                                "overlay_id": "caption:film_diary",
+                                "source": "remote",
+                                "alt_text": "Một ngày rất chill",
+                                "caption": {
+                                    "background": {
+                                        "image": {
+                                            "type": "image",
+                                            "data": "https://public.locketcamera.com/locket-public/gold_promos/gold_promo_camera_roll.png",
+                                            "source": "url"
+                                        },
+                                        "colors": [
+                                            "#8C9166",
+                                            "#585B38",
+                                            "#927266",
+                                            "#27312B"
+                                        ]
+                                    },
+                                    "icon": {
+                                        "type": "image",
+                                        "data": "https://public.locketcamera.com/locket-public/journal_calendar_assets/holiday_indicators/st_patricks_indicator%403x.png",
+                                        "source": "url"
+                                    },
+                                    "max_lines": 1,
+                                    "text": "Một ngày rất chill",
+                                    "text_color": "#FFFDD0",
+                                    "type": "static_content"
+                                }
+                            },
+                            {
+                                "overlay_id": "caption:strangers",
+                                "source": "remote",
+                                "alt_text": "Người lạ",
+                                "caption": {
+                                    "background": {
+                                        "image": {
+                                            "type": "image",
+                                            "data": "https://public.locketcamera.com/locket-public/gold_promos/gold_promo_views.png",
+                                            "source": "url"
+                                        },
+                                        "colors": [
+                                            "#363336",
+                                            "#A7A2A6",
+                                            "#512E26",
+                                            "#443D3B"
+                                        ]
+                                    },
+                                    "icon": {
+                                        "data": "eye.fill",
+                                        "type": "sf_symbol",
+                                        "color": "#0A84FF"
+                                    },
+                                    "max_lines": 1,
+                                    "text": "Người lạ",
+                                    "text_color": "#FFFFFF",
+                                    "type": "static_content"
+                                }
+                            },
+                            {
+                                "overlay_id": "caption:genz_flex",
+                                "source": "remote",
+                                "alt_text": "Mood: Chill",
+                                "caption": {
+                                    "background": {
+                                        "image": {
+                                            "type": "image",
+                                            "data": "https://public.locketcamera.com/locket-public/gold_promos/gold_promo_widgets.png",
+                                            "source": "url"
+                                        },
+                                        "colors": [
+                                            "#73654A",
+                                            "#251E05",
+                                            "#5C422D",
+                                            "#735944"
+                                        ]
+                                    },
+                                    "icon": {
+                                        "data": "camera.fill",
+                                        "type": "sf_symbol",
+                                        "color": "#FF007F"
+                                    },
+                                    "max_lines": 1,
+                                    "text": "Mood: Chill 💅",
+                                    "text_color": "#FFFFFF",
+                                    "type": "static_content"
+                                }
+                            }
                             ]
                     },
-                    {
-                            "section": "🎨 Tình yêu & Cơm chó 💕",
-                            "items": [
-                                    {
-                                            "overlay_id": "caption:em_nho_anhh",
-                                            "source": "remote",
-                                            "caption": {
-                                                    "background": {
-                                                            "colors": [
-                                                                    "#FF6B81",
-                                                                    "#FF8E9E",
-                                                                    "#FFB3C6"
-                                                            ]
-                                                    },
-                                                    "icon": {
-                                                            "data": "🥺",
-                                                            "type": "emoji"
-                                                    },
-                                                    "max_lines": 1,
-                                                    "text": "em nhớ anhh",
-                                                    "text_color": "#8C1938",
-                                                    "type": "static_content"
-                                            }
-                                    },
-                                    {
-                                            "overlay_id": "caption:nho_anh_phien",
-                                            "source": "remote",
-                                            "caption": {
-                                                    "background": {
-                                                            "colors": [
-                                                                    "#F0B5CB",
-                                                                    "#F6D0DF",
-                                                                    "#DCCAF0"
-                                                            ]
-                                                    },
-                                                    "icon": {
-                                                            "data": "🥺",
-                                                            "type": "emoji"
-                                                    },
-                                                    "max_lines": 1,
-                                                    "text": "nhớ anh tới mức hơi phiền",
-                                                    "text_color": "#70445A",
-                                                    "type": "static_content"
-                                            }
-                                    },
-                                    {
-                                            "overlay_id": "caption:i_love_you",
-                                            "source": "remote",
-                                            "caption": {
-                                                    "background": {
-                                                            "colors": [
-                                                                    "#FF8FAB",
-                                                                    "#FFC2D1",
-                                                                    "#FFE5EC"
-                                                            ]
-                                                    },
-                                                    "icon": {
-                                                            "data": "💗",
-                                                            "type": "emoji"
-                                                    },
-                                                    "max_lines": 1,
-                                                    "text": "i love you",
-                                                    "text_color": "#8A304F",
-                                                    "type": "static_content"
-                                            }
-                                    },
-                                    {
-                                            "overlay_id": "caption:yeu_cuc_dang",
-                                            "source": "remote",
-                                            "caption": {
-                                                    "background": {
-                                                            "colors": [
-                                                                    "#F2B5C8",
-                                                                    "#F8D5D9",
-                                                                    "#F6E5D2"
-                                                            ]
-                                                    },
-                                                    "icon": {
-                                                            "data": "🎀",
-                                                            "type": "emoji"
-                                                    },
-                                                    "max_lines": 1,
-                                                    "text": "yêu cục dàng",
-                                                    "text_color": "#754454",
-                                                    "type": "static_content"
-                                            }
-                                    },
-                                    {
-                                            "overlay_id": "caption:yeu_emmm",
-                                            "source": "remote",
-                                            "caption": {
-                                                    "background": {
-                                                            "colors": [
-                                                                    "#F2AFC6",
-                                                                    "#F7C9D9",
-                                                                    "#E5CFF4"
-                                                            ]
-                                                    },
-                                                    "icon": {
-                                                            "data": "💗",
-                                                            "type": "emoji"
-                                                    },
-                                                    "max_lines": 1,
-                                                    "text": "Yeu Emmm",
-                                                    "text_color": "#70445C",
-                                                    "type": "static_content"
-                                            }
-                                    },
-                                    {
-                                            "overlay_id": "caption:yeu_anhhh",
-                                            "source": "remote",
-                                            "caption": {
-                                                    "background": {
-                                                            "colors": [
-                                                                    "#B8C9F2",
-                                                                    "#D5DDF8",
-                                                                    "#E8CFF0"
-                                                            ]
-                                                    },
-                                                    "icon": {
-                                                            "data": "🫶",
-                                                            "type": "emoji"
-                                                    },
-                                                    "max_lines": 1,
-                                                    "text": "Yeu Anhhh",
-                                                    "text_color": "#414C72",
-                                                    "type": "static_content"
-                                            }
-                                    },
-                                    {
-                                            "overlay_id": "caption:baby_love",
-                                            "source": "remote",
-                                            "caption": {
-                                                    "background": {
-                                                            "colors": [
-                                                                    "#FFB6C1",
-                                                                    "#FF69B4",
-                                                                    "#FF1493"
-                                                            ]
-                                                    },
-                                                    "icon": {
-                                                            "data": "🧸",
-                                                            "type": "emoji"
-                                                    },
-                                                    "max_lines": 1,
-                                                    "text": "Baby Love 💖",
-                                                    "text_color": "#FFFFFFE6",
-                                                    "type": "static_content"
-                                            }
-                                    },
-                                    {
-                                            "overlay_id": "caption:muon_duoc_om",
-                                            "source": "remote",
-                                            "caption": {
-                                                    "background": {
-                                                            "colors": [
-                                                                    "#FF9A9E",
-                                                                    "#FECFEF"
-                                                    ]
-                                                    },
-                                                    "icon": {
-                                                            "data": "🫂",
-                                                            "type": "emoji"
-                                                    },
-                                                    "max_lines": 1,
-                                                    "text": "Muốn được ôm",
-                                                    "text_color": "#FFFFFF",
-                                                    "type": "static_content"
-                                            }
-                                    },
-                                    {
-                                            "overlay_id": "caption:cho_hun_mieng",
-                                            "source": "remote",
-                                            "caption": {
-                                                    "background": {
-                                                            "colors": [
-                                                                    "#F3AFC7",
-                                                                    "#F8D0D8",
-                                                                    "#F4C9BB"
-                                                            ]
-                                                    },
-                                                    "icon": {
-                                                            "data": "😘",
-                                                            "type": "emoji"
-                                                    },
-                                                    "max_lines": 1,
-                                                    "text": "cho hun miếng coi",
-                                                    "text_color": "#754252",
-                                                    "type": "static_content"
-                                            }
-                                    },
-                                    {
-                                            "overlay_id": "caption:me_anh_me_ngu",
-                                            "source": "remote",
-                                            "caption": {
-                                                    "background": {
-                                                            "colors": [
-                                                                    "#C4C8EF",
-                                                                    "#DED3F4",
-                                                                    "#EBCDE4"
-                                                            ]
-                                                    },
-                                                    "icon": {
-                                                            "data": "💤",
-                                                            "type": "emoji"
-                                                    },
-                                                    "max_lines": 1,
-                                                    "text": "mê anh hơn mê ngủ",
-                                                    "text_color": "#4F4770",
-                                                    "type": "static_content"
-                                            }
-                                    },
-                                    {
-                                            "overlay_id": "caption:be_be_can_do",
-                                            "source": "remote",
-                                            "caption": {
-                                                    "background": {
-                                                            "colors": [
-                                                                    "#FF8FAB",
-                                                                    "#FFC2D1",
-                                                                    "#FFE5EC"
-                                                            ]
-                                                    },
-                                                    "icon": {
-                                                            "data": "🎀",
-                                                            "type": "emoji"
-                                                    },
-                                                    "max_lines": 1,
-                                                    "text": "em bé cần được dỗ",
-                                                    "text_color": "#812D4A",
-                                                    "type": "static_content"
-                                            }
-                                    },
-                                    {
-                                            "overlay_id": "caption:iu_thi_noi",
-                                            "source": "remote",
-                                            "caption": {
-                                                    "background": {
-                                                            "colors": [
-                                                                    "#FFD166",
-                                                                    "#FFE8A3",
-                                                                    "#FFF3D0"
-                                                            ]
-                                                    },
-                                                    "icon": {
-                                                            "data": "🤭",
-                                                            "type": "emoji"
-                                                    },
-                                                    "max_lines": 1,
-                                                    "text": "iu thì nói, đừng có ngại",
-                                                    "text_color": "#704510",
-                                                    "type": "static_content"
-                                            }
-                                    },
-                                    {
-                                            "overlay_id": "caption:iu_hong_thi_bao",
-                                            "source": "remote",
-                                            "caption": {
-                                                    "background": {
-                                                            "colors": [
-                                                                    "#FF6B6B",
-                                                                    "#FF9999",
-                                                                    "#FFD1C9"
-                                                            ]
-                                                    },
-                                                    "icon": {
-                                                            "data": "🎀",
-                                                            "type": "emoji"
-                                                    },
-                                                    "max_lines": 1,
-                                                    "text": "iu hong thì bảo",
-                                                    "text_color": "#812626",
-                                                    "type": "static_content"
-                                            }
-                                    },
-                                    {
-                                            "overlay_id": "caption:anh_thuong_em",
-                                            "source": "remote",
-                                            "caption": {
-                                                    "background": {
-                                                            "colors": [
-                                                                    "#A0C4FF",
-                                                                    "#BDE0FE",
-                                                                    "#DFF3FF"
-                                                            ]
-                                                    },
-                                                    "icon": {
-                                                            "data": "🥹",
-                                                            "type": "emoji"
-                                                    },
-                                                    "max_lines": 1,
-                                                    "text": "anh có thương em thiệt hong",
-                                                    "text_color": "#23466F",
-                                                    "type": "static_content"
-                                            }
-                                    },
-                                    {
-                                            "overlay_id": "caption:yeu_em_nhiem_vu",
-                                            "source": "remote",
-                                            "caption": {
-                                                    "background": {
-                                                            "colors": [
-                                                                    "#B7E4C7",
-                                                                    "#D8F3DC",
-                                                                    "#F0FFF1"
-                                                            ]
-                                                    },
-                                                    "icon": {
-                                                            "data": "🫡",
-                                                            "type": "emoji"
-                                                    },
-                                                    "max_lines": 1,
-                                                    "text": "yêu em là nhiệm vụ cả đời",
-                                                    "text_color": "#24563A",
-                                                    "type": "static_content"
-                                            }
-                                    },
-                                    {
-                                            "overlay_id": "caption:crush_nhin",
-                                            "source": "remote",
-                                            "caption": {
-                                                    "background": {
-                                                            "colors": [
-                                                                    "#CDB4DB",
-                                                                    "#E2CFEA",
-                                                                    "#F3E5F5"
-                                                            ]
-                                                    },
-                                                    "icon": {
-                                                            "data": "🫠",
-                                                            "type": "emoji"
-                                                    },
-                                                    "max_lines": 1,
-                                                    "text": "crush nhìn em một cái là xong",
-                                                    "text_color": "#593B68",
-                                                    "type": "static_content"
-                                            }
-                                    },
-                                    {
-                                            "overlay_id": "caption:ngoai_le_cua_em",
-                                            "source": "remote",
-                                            "caption": {
-                                                    "background": {
-                                                            "colors": [
-                                                                    "#80CBC4",
-                                                                    "#B2DFDB",
-                                                                    "#E0F2F1"
-                                                            ]
-                                                    },
-                                                    "icon": {
-                                                            "data": "🫶",
-                                                            "type": "emoji"
-                                                    },
-                                                    "max_lines": 1,
-                                                    "text": "anh là ngoại lệ của em",
-                                                    "text_color": "#205953",
-                                                    "type": "static_content"
-                                            }
-                                    },
-                                    {
-                                            "overlay_id": "caption:dang_ban_tuong_tu",
-                                            "source": "remote",
-                                            "caption": {
-                                                    "background": {
-                                                            "colors": [
-                                                                    "#1A2980",
-                                                                    "#26D0CE"
-                                                            ]
-                                                    },
-                                                    "icon": {
-                                                            "data": "💭",
-                                                            "type": "emoji"
-                                                    },
-                                                    "max_lines": 1,
-                                                    "text": "Đang bận tương tư",
-                                                    "text_color": "#FFFFFF",
-                                                    "type": "static_content"
-                                            }
-                                    },
-                                    {
-                                            "overlay_id": "caption:mac_bay_tinh_yeu",
-                                            "source": "remote",
-                                            "caption": {
-                                                    "background": {
-                                                            "colors": [
-                                                                    "#EE9CA7",
-                                                                    "#FFDDE1"
-                                                            ]
-                                                    },
-                                                    "icon": {
-                                                            "data": "💘",
-                                                            "type": "emoji"
-                                                    },
-                                                    "max_lines": 1,
-                                                    "text": "Mắc bẫy tình yêu",
-                                                    "text_color": "#000000E6",
-                                                    "type": "static_content"
-                                            }
-                                    },
-                                    {
-                                            "overlay_id": "caption:minh_cuoi_nhau",
-                                            "source": "remote",
-                                            "caption": {
-                                                    "background": {
-                                                            "colors": [
-                                                                    "#F0B8CD",
-                                                                    "#F7D4DF",
-                                                                    "#E7C9EF"
-                                                            ]
-                                                    },
-                                                    "icon": {
-                                                            "data": "💍",
-                                                            "type": "emoji"
-                                                    },
-                                                    "max_lines": 1,
-                                                    "text": "hông ấy mình cưới nhau đi",
-                                                    "text_color": "#70465B",
-                                                    "type": "static_content"
-                                            }
-                                    },
-                                    {
-                                            "overlay_id": "caption:wedding_time",
-                                            "source": "remote",
-                                            "caption": {
-                                                    "background": {
-                                                            "colors": [
-                                                                    "#FFE4E1",
-                                                                    "#E73C7E"
-                                                            ]
-                                                    },
-                                                    "icon": {
-                                                            "data": "💍",
-                                                            "type": "emoji"
-                                                    },
-                                                    "max_lines": 1,
-                                                    "text": "Wedding Time!",
-                                                    "localized_text": {
-                                                            "en": "Wedding Time!",
-                                                            "vn": "Đám cưới nè!"
-                                                    },
-                                                    "text_color": "#FFFFFFE6",
-                                                    "type": "static_content"
-                                            }
-                                    },
-                                    {
-                                            "overlay_id": "caption:dating_time",
-                                            "source": "remote",
-                                            "caption": {
-                                                    "background": {
-                                                            "colors": [
-                                                                    "#E91E63",
-                                                                    "#F44336"
-                                                            ]
-                                                    },
-                                                    "icon": {
-                                                            "data": "💕",
-                                                            "type": "emoji"
-                                                    },
-                                                    "max_lines": 1,
-                                                    "text": "Dating Time!",
-                                                    "text_color": "#FFFFFFE6",
-                                                    "type": "static_content"
-                                            }
-                                    },
-                                    {
-                                            "overlay_id": "caption:tuong_love_hoa_ra_lop",
-                                            "source": "remote",
-                                            "caption": {
-                                                    "background": {
-                                                            "colors": [
-                                                                    "#C9184A",
-                                                                    "#FF4D6D",
-                                                                    "#FFB3C6"
-                                                            ]
-                                                    },
-                                                    "icon": {
-                                                            "data": "❤️🩹",
-                                                            "type": "emoji"
-                                                    },
-                                                    "max_lines": 1,
-                                                    "text": "Tưởng love hoá ra lốp",
-                                                    "text_color": "#64152F",
-                                                    "type": "static_content"
-                                            }
-                                    },
-                                    {
-                                            "overlay_id": "caption:cam_thay_hanh_phuc",
-                                            "source": "remote",
-                                            "caption": {
-                                                    "background": {
-                                                            "colors": [
-                                                                    "#EC407A",
-                                                                    "#F8BBD0"
-                                                            ]
-                                                    },
-                                                    "icon": {
-                                                            "data": "🇻🇳",
-                                                            "type": "emoji"
-                                                    },
-                                                    "max_lines": 1,
-                                                    "text": "Cảm thấy hạnh phúc",
-                                                    "localized_text": {
-                                                            "en": "Feeling Happy",
-                                                            "vn": "Cảm thấy hạnh phúc"
-                                                    },
-                                                    "text_color": "#FFFFFFE6",
-                                                    "type": "static_content"
-                                            }
-                                    }
-                            ]
-                    },
+                    
                     {
                             "section": "🎨 Holiday Caption",
                             "items": [
@@ -1509,30 +1163,7 @@ if (ua.includes("Locket")) {
                                                     "type": "static_content"
                                             }
                                     },
-                                    {
-                                            "overlay_id": "caption:christmas_day_2026",
-                                            "source": "remote",
-                                            "caption": {
-                                                    "background": {
-                                                            "colors": [
-                                                                    "#E53935",
-                                                                    "#A81818"
-                                                            ]
-                                                    },
-                                                    "icon": {
-                                                            "data": "🎄",
-                                                            "type": "emoji"
-                                                    },
-                                                    "max_lines": 1,
-                                                    "text": "Giáng sinh an lành",
-                                                    "localized_text": {
-                                                            "en": "Giáng sinh an lành",
-                                                            "vn": "Giáng sinh an lành"
-                                                    },
-                                                    "text_color": "#FFFFFF",
-                                                    "type": "static_content"
-                                            }
-                                    },
+                                    
                                     {
                                             "overlay_id": "caption:new_years_eve_2026",
                                             "source": "remote",
@@ -1842,28 +1473,7 @@ if (ua.includes("Locket")) {
                                         "VN"
                                     ]
                                 },
-                                {
-                                    "overlay_id": "caption:christmas_eve_2026_v22",
-                                    "source": "remote",
-                                    "caption": {
-                                        "background": {
-                                            "colors": [
-                                                "#00A652",
-                                                "#00A053",
-                                                "#38785A",
-                                                "#01753E"
-                                            ]
-                                        },
-                                        "icon": {
-                                            "data": "🕯️",
-                                            "type": "emoji"
-                                        },
-                                        "max_lines": 1,
-                                        "text": "Giáng sinh an lành",
-                                        "text_color": "#FFFFFF",
-                                        "type": "static_content"
-                                    }
-                                },
+                        
                                 {
                                     "overlay_id": "caption:photo_christmas_day_2026",
                                     "source": "remote",
@@ -2039,26 +1649,7 @@ if (ua.includes("Locket")) {
                                                     "type": "static_content"
                                             }
                                     },
-                                    {
-                                            "overlay_id": "caption:miss_you",
-                                            "source": "remote",
-                                            "caption": {
-                                                    "background": {
-                                                            "colors": [
-                                                                    "#EC0C00",
-                                                                    "#FF493F"
-                                                            ]
-                                                    },
-                                                    "icon": {
-                                                            "data": "🥰",
-                                                            "type": "emoji"
-                                                    },
-                                                    "max_lines": 1,
-                                                    "text": "Miss you",
-                                                    "text_color": "#FFFFFFDB",
-                                                    "type": "static_content"
-                                            }
-                                    },
+                                  
                                 {
                                     "overlay_id": "caption:photo_miss_you",
                                     "source": "remote",
@@ -4052,234 +3643,7 @@ if (ua.includes("Locket")) {
                                     }
                             ]
                     },
-                    {
-                        "section": "🎨 Decorative by Duy Vinh",
-                        "items": [
-                            {
-                                "overlay_id": "caption:duyvinh09",
-                                "source": "remote",
-                                "caption": {
-                                    "background": {
-                                        "colors": [
-                                            "#A5EDF7",
-                                            "#A4EFED",
-                                            "#C1DEF0",
-                                            "#CFD6F6"
-                                        ]
-                                    },
-                                    "icon": {
-                                        "data": "tortoise.fill",
-                                        "type": "sf_symbol",
-                                        "color": "#183153"
-                                    },
-                                    "max_lines": 1,
-                                    "text": "duyvinh09",
-                                    "text_color": "#183153",
-                                    "type": "static_content"
-                                }
-                            },
-                            {
-                                "overlay_id": "caption:photo_cu",
-                                "source": "remote",
-                                "caption": {
-                                    "background": {
-                                        "colors": [
-                                            "#FFD99B",
-                                            "#FEDB9C",
-                                            "#FFCFB9",
-                                            "#FFC9CA"
-                                        ]
-                                    },
-                                    "max_lines": 1,
-                                    "text": "Cu 🐎",
-                                    "text_color": "#633B24",
-                                    "type": "static_content"
-                                }
-                            },
-                            {
-                                "overlay_id": "caption:photo_tuat",
-                                "source": "remote",
-                                "caption": {
-                                    "background": {
-                                        "colors": [
-                                            "#3D231A",
-                                            "#7D5B4B",
-                                            "#AA7752",
-                                            "#C5905B"
-                                        ]
-                                    },
-                                    "icon": {
-                                        "data": "🐕",
-                                        "type": "emoji"
-                                    },
-                                    "max_lines": 1,
-                                    "text": "Tuất",
-                                    "text_color": "#FFFFFFE6",
-                                    "type": "static_content"
-                                }
-                            },
-                            {
-                                "overlay_id": "caption:photo_snake_vibes",
-                                "source": "remote",
-                                "caption": {
-                                    "background": {
-                                        "colors": [
-                                            "#008730",
-                                            "#068F36",
-                                            "#34A54B",
-                                            "#39B658"
-                                        ]
-                                    },
-                                    "icon": {
-                                        "data": "🐍",
-                                        "type": "emoji"
-                                    },
-                                    "max_lines": 1,
-                                    "text": "Snake Vibes",
-                                    "text_color": "#FFFFFFE6",
-                                    "type": "static_content"
-                                }
-                            },
-                            {
-                                "overlay_id": "caption:photo_du_an_ma",
-                                "source": "remote",
-                                "caption": {
-                                    "background": {
-                                        "colors": [
-                                            "#29383E",
-                                            "#2F3843",
-                                            "#3A535D",
-                                            "#3F5565"
-                                        ]
-                                    },
-                                    "icon": {
-                                        "data": "👻",
-                                        "type": "emoji"
-                                    },
-                                    "max_lines": 1,
-                                    "text": "dự án ma",
-                                    "text_color": "#FFFFFFE6",
-                                    "type": "static_content"
-                                }
-                            },
-                            {
-                                "overlay_id": "caption:love_vietnam",
-                                "source": "remote",
-                                "alt_text": "Tôi yêu Việt Nam",
-                                "caption": {
-                                    "background": {
-                                        "image": {
-                                            "type": "image",
-                                            "data": "star_sign_background",
-                                            "source": "local"
-                                        },
-                                        "colors": [
-                                            "#ED0002",
-                                            "#C73B3F",
-                                            "#EF0000",
-                                            "#EE0305"
-                                        ]
-                                    },
-                                    "icon": {
-                                        "type": "image",
-                                        "data": "https://storage.googleapis.com/locket-public/journal_calendar_assets/holiday_indicators/valentines_indicator%403x.png",
-                                        "source": "url"
-                                    },
-                                    "max_lines": 1,
-                                    "text": "Tôi yêu Việt Nam",
-                                    "text_color": "#FFFF00",
-                                    "type": "static_content"
-                                }
-                            },
-                            {
-                                "overlay_id": "caption:film_diary",
-                                "source": "remote",
-                                "alt_text": "Một ngày rất chill",
-                                "caption": {
-                                    "background": {
-                                        "image": {
-                                            "type": "image",
-                                            "data": "https://public.locketcamera.com/locket-public/gold_promos/gold_promo_camera_roll.png",
-                                            "source": "url"
-                                        },
-                                        "colors": [
-                                            "#8C9166",
-                                            "#585B38",
-                                            "#927266",
-                                            "#27312B"
-                                        ]
-                                    },
-                                    "icon": {
-                                        "type": "image",
-                                        "data": "https://public.locketcamera.com/locket-public/journal_calendar_assets/holiday_indicators/st_patricks_indicator%403x.png",
-                                        "source": "url"
-                                    },
-                                    "max_lines": 1,
-                                    "text": "Một ngày rất chill",
-                                    "text_color": "#FFFDD0",
-                                    "type": "static_content"
-                                }
-                            },
-                            {
-                                "overlay_id": "caption:strangers",
-                                "source": "remote",
-                                "alt_text": "Người lạ",
-                                "caption": {
-                                    "background": {
-                                        "image": {
-                                            "type": "image",
-                                            "data": "https://public.locketcamera.com/locket-public/gold_promos/gold_promo_views.png",
-                                            "source": "url"
-                                        },
-                                        "colors": [
-                                            "#363336",
-                                            "#A7A2A6",
-                                            "#512E26",
-                                            "#443D3B"
-                                        ]
-                                    },
-                                    "icon": {
-                                        "data": "eye.fill",
-                                        "type": "sf_symbol",
-                                        "color": "#0A84FF"
-                                    },
-                                    "max_lines": 1,
-                                    "text": "Người lạ",
-                                    "text_color": "#FFFFFF",
-                                    "type": "static_content"
-                                }
-                            },
-                            {
-                                "overlay_id": "caption:genz_flex",
-                                "source": "remote",
-                                "alt_text": "Mood: Chill",
-                                "caption": {
-                                    "background": {
-                                        "image": {
-                                            "type": "image",
-                                            "data": "https://public.locketcamera.com/locket-public/gold_promos/gold_promo_widgets.png",
-                                            "source": "url"
-                                        },
-                                        "colors": [
-                                            "#73654A",
-                                            "#251E05",
-                                            "#5C422D",
-                                            "#735944"
-                                        ]
-                                    },
-                                    "icon": {
-                                        "data": "camera.fill",
-                                        "type": "sf_symbol",
-                                        "color": "#FF007F"
-                                    },
-                                    "max_lines": 1,
-                                    "text": "Mood: Chill 💅",
-                                    "text_color": "#FFFFFF",
-                                    "type": "static_content"
-                                }
-                            }
-                        ]
-                    },
+                   
                     {
                         "section": "🎨 Gen Z & Flex 💅",
                         "items": [
@@ -5811,7 +5175,7 @@ if (ua.includes("Locket")) {
                                 "caption": {
                                     "type": "static_content",
                                     "max_lines": 1,
-                                    "text": "Chạn bố mày đi",
+                                    "text": "Chann bố mày đi",
                                     "icon": {
                                         "type": "emoji",
                                         "data": "🙄"
