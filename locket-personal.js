@@ -55,7 +55,7 @@ if (ua.includes("Locket")) {
                 {
                     title: "Success...",
                     body: "private custom",
-                    url:"https://i.postimg.cc/cC0pyMVK/921420109-1673872701070992-164594379675014469-n.jpg"
+                    imageURL: "https://i.postimg.cc/cC0pyMVK/921420109-1673872701070992-164594379675014469-n.jpg"
                 
                 }
             ],
@@ -656,138 +656,7 @@ if (ua.includes("Locket")) {
                                                     "type": "static_content"
                                             }
                                     },
-                                    {
-                                            "overlay_id": "caption:coffee_time",
-                                            "source": "remote",
-                                            "caption": {
-                                                    "background": {
-                                                            "colors": [
-                                                                    "#4E342E",
-                                                                    "#8D6E63"
-                                                            ]
-                                                    },
-                                                    "icon": {
-                                                            "data": "☕",
-                                                            "type": "emoji"
-                                                    },
-                                                    "max_lines": 1,
-                                                    "text": "Coffee Time!",
-                                                    "localized_text": {
-                                                            "en": "Coffee Time!",
-                                                            "vn": "Giờ uống cà phê!"
-                                                    },
-                                                    "text_color": "#FFFFFFE6",
-                                                    "type": "static_content"
-                                            }
-                                    },
-                                    {
-                                            "overlay_id": "caption:snake_vibes",
-                                            "source": "remote",
-                                            "caption": {
-                                                    "background": {
-                                                            "colors": [
-                                                                    "#2E7D32",
-                                                                    "#66BB6A"
-                                                            ]
-                                                    },
-                                                    "icon": {
-                                                            "data": "🐍",
-                                                            "type": "emoji"
-                                                    },
-                                                    "max_lines": 1,
-                                                    "text": "Snake Vibes",
-                                                    "localized_text": {
-                                                            "en": "Snake Vibes",
-                                                            "vn": "Chất rắn"
-                                                    },
-                                                    "text_color": "#FFFFFFE6",
-                                                    "type": "static_content"
-                                            }
-                                    },
-                                    {
-                                            "overlay_id": "caption:mixue_time",
-                                            "source": "remote",
-                                            "caption": {
-                                                    "background": {
-                                                            "colors": [
-                                                                    "#FFF9C4",
-                                                                    "#F8BBD0"
-                                                            ]
-                                                    },
-                                                    "icon": {
-                                                            "data": "🍦",
-                                                            "type": "emoji"
-                                                    },
-                                                    "max_lines": 1,
-                                                    "text": "Mixue Time!",
-                                                    "localized_text": {
-                                                            "en": "Mixue Time!",
-                                                            "vn": "Giờ Mixue!"
-                                                    },
-                                                    "text_color": "#000000E6",
-                                                    "type": "static_content"
-                                            }
-                                    },
-                                    {
-                                            "overlay_id": "caption:locket_time",
-                                            "source": "remote",
-                                            "caption": {
-                                                    "background": {
-                                                            "colors": [
-                                                                    "#ECEFF1",
-                                                                    "#B3E5FC"
-                                                            ]
-                                                    },
-                                                    "icon": {
-                                                            "data": "📷",
-                                                            "type": "emoji"
-                                                    },
-                                                    "max_lines": 1,
-                                                    "text": "Locket Time!",
-                                                    "text_color": "#000000E6",
-                                                    "type": "static_content"
-                                            }
-                                    },
-                                    {
-                                            "overlay_id": "caption:cinema_time",
-                                            "source": "remote",
-                                            "caption": {
-                                                    "background": {
-                                                            "colors": [
-                                                                    "#1A237E",
-                                                                    "#455A64"
-                                                            ]
-                                                    },
-                                                    "icon": {
-                                                            "data": "🎬",
-                                                            "type": "emoji"
-                                                    },
-                                                    "max_lines": 1,
-                                                    "text": "Cinema Time!",
-                                                    "text_color": "#FFFFFFE6",
-                                                    "type": "static_content"
-                                            }
-                                    },
-                                    {
-                                            "overlay_id": "caption:dating_time",
-                                            "source": "remote",
-                                            "caption": {
-                                                    "background": {
-                                                            "colors": [
-                                                                    "#E91E63",
-                                                                    "#F44336"
-                                                            ]
-                                                    },
-                                                    "icon": {
-                                                            "data": "💕",
-                                                            "type": "emoji"
-                                                    },
-                                                    "max_lines": 1,
-                                                    "text": "Dating Time!",
-                                                    "text_color": "#FFFFFFE6",
-                                                    "type": "static_content"
-                                            }
-                                    },
+                                   
                                     {
                                             "overlay_id": "caption:graduation_day",
                                             "source": "remote",
@@ -812,79 +681,7 @@ if (ua.includes("Locket")) {
                                                     "type": "static_content"
                                             }
                                     },
-                                    {
-                                            "overlay_id": "caption:shopping_time",
-                                            "source": "remote",
-                                            "caption": {
-                                                    "background": {
-                                                            "colors": [
-                                                                    "#B3E5FC",
-                                                                    "#FFFFFF"
-                                                            ]
-                                                    },
-                                                    "icon": {
-                                                            "data": "🛍️",
-                                                            "type": "emoji"
-                                                    },
-                                                    "max_lines": 1,
-                                                    "text": "Shopping Time!",
-                                                    "localized_text": {
-                                                            "en": "Shopping Time!",
-                                                            "vn": "Giờ mua sắm!"
-                                                    },
-                                                    "text_color": "#000000E6",
-                                                    "type": "static_content"
-                                            }
-                                    },
-                                    {
-                                            "overlay_id": "caption:dinner_time",
-                                            "source": "remote",
-                                            "caption": {
-                                                    "background": {
-                                                            "colors": [
-                                                                    "#FFCCBC",
-                                                                    "#FF8A80"
-                                                            ]
-                                                    },
-                                                    "icon": {
-                                                            "data": "🍽️",
-                                                            "type": "emoji"
-                                                    },
-                                                    "max_lines": 1,
-                                                    "text": "Dinner Time!",
-                                                    "localized_text": {
-                                                            "en": "Dinner Time!",
-                                                            "vn": "Giờ ăn tối!"
-                                                    },
-                                                    "text_color": "#FFFFFFE6",
-                                                    "type": "static_content"
-                                            }
-                                    },
-                                    {
-                                            "overlay_id": "caption:chilling_time",
-                                            "source": "remote",
-                                            "caption": {
-                                                    "background": {
-                                                            "colors": [
-                                                                    "#E1BEE7",
-                                                                    "#F8BBD0"
-                                                            ]
-                                                    },
-                                                    "icon": {
-                                                            "data": "🌴",
-                                                            "type": "emoji"
-                                                    },
-                                                    "max_lines": 1,
-                                                    "text": "Chilling Time!",
-                                                    "localized_text": {
-                                                            "en": "Chilling Time!",
-                                                            "vn": "Giờ thư giãn!"
-                                                    },
-                                                    "text_color": "#FFFFFFE6",
-                                                    "type": "static_content"
-                                            }
-                                    },
-                             
+                                   
                             {
                                 "overlay_id": "caption:photo_cu",
                                 "source": "remote",
@@ -1228,51 +1025,8 @@ if (ua.includes("Locket")) {
                                                     "type": "static_content"
                                             }
                                     },
-                                {
-                                    "overlay_id": "caption:photo_halloween_2026",
-                                    "source": "remote",
-                                    "caption": {
-                                        "background": {
-                                            "colors": [
-                                                "#321002",
-                                                "#441500",
-                                                "#9F3D05",
-                                                "#C33D02"
-                                            ]
-                                        },
-                                        "icon": {
-                                            "type": "image",
-                                            "data": "https://storage.googleapis.com/locket-public/journal_calendar_assets/holiday_indicators/halloween_indicator%403x.png",
-                                            "source": "url"
-                                        },
-                                        "max_lines": 1,
-                                        "text": "Halloween",
-                                        "text_color": "#FFB182",
-                                        "type": "static_content"
-                                    }
-                                },
-                                {
-                                    "overlay_id": "caption:photo_autumn_2026",
-                                    "source": "remote",
-                                    "caption": {
-                                        "background": {
-                                            "colors": [
-                                                "#FFD68B",
-                                                "#FFCE7B",
-                                                "#FEAD39",
-                                                "#FDA821"
-                                            ]
-                                        },
-                                        "icon": {
-                                            "data": "🍂",
-                                            "type": "emoji"
-                                        },
-                                        "max_lines": 1,
-                                        "text": "Xin chào Mùa Thu",
-                                        "text_color": "#FFFFFF",
-                                        "type": "static_content"
-                                    }
-                                },
+                                
+                               
                                 {
                                     "overlay_id": "caption:election_day_vote_2026",
                                     "source": "remote",
@@ -1499,28 +1253,7 @@ if (ua.includes("Locket")) {
                                         "VN"
                                     ]
                                 },
-                                {
-                                    "overlay_id": "caption:christmas_eve_2026_v24",
-                                    "source": "remote",
-                                    "caption": {
-                                        "background": {
-                                            "colors": [
-                                                "#F8162C",
-                                                "#EF0B2A",
-                                                "#CB0012",
-                                                "#C0010F"
-                                            ]
-                                        },
-                                        "icon": {
-                                            "data": "🎄",
-                                            "type": "emoji"
-                                        },
-                                        "max_lines": 1,
-                                        "text": "Giáng sinh an lành",
-                                        "text_color": "#FFFFFF",
-                                        "type": "static_content"
-                                    }
-                                },
+                               
                                 {
                                     "overlay_id": "caption:no_memory",
                                     "source": "remote",
@@ -1629,26 +1362,7 @@ if (ua.includes("Locket")) {
                                                     "type": "static_content"
                                             }
                                     },
-                                    {
-                                            "overlay_id": "caption:ootd",
-                                            "source": "remote",
-                                            "caption": {
-                                                    "background": {
-                                                            "colors": [
-                                                                    "#FFFFFF",
-                                                                    "#DBDBDB"
-                                                            ]
-                                                    },
-                                                    "icon": {
-                                                            "data": "🕶",
-                                                            "type": "emoji"
-                                                    },
-                                                    "max_lines": 1,
-                                                    "text": "OOTD",
-                                                    "text_color": "#101010E6",
-                                                    "type": "static_content"
-                                            }
-                                    },
+                                   
                                   
                                 {
                                     "overlay_id": "caption:photo_miss_you",
