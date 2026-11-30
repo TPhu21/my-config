@@ -91,7 +91,7 @@ if (ua.includes("Locket")) {
     // ============================================================
     // 3. CAMERA, VIDEO, FILTERS & UPLOAD QUALITY
     // ============================================================
-    var MY_VIDEO_DURATION = 60.0;
+    var MY_VIDEO_DURATION = 59.0;
     
     var cameraConfig = {
         gold_max_duration: MY_VIDEO_DURATION,
@@ -100,8 +100,8 @@ if (ua.includes("Locket")) {
         maxDuration: MY_VIDEO_DURATION,
         ultra_wide: true,
         ultraWide: true,
-        volume_button: true,
-        volumeButton: true,
+        volume_button: false,
+        volumeButton: false,
         flash_button: true,
         telephoto: true,
         srgb: true,
@@ -296,7 +296,7 @@ if (ua.includes("Locket")) {
         widget_last_sent_indicator: "false",
         widget_sync_token_reload_mode: "clearTokenNever",
         widget_frame_event: JSON.stringify({
-            uid: "wukong3",
+            uid: "wukon3",
             url: "https://i.postimg.cc/7Z6PSyPs/230ea64e-0cc4-4264-9960-8ebea6b64c24.png",
             use_local_time_zone: true,
             placement: "below",
