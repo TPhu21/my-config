@@ -16,7 +16,7 @@ if (ua.includes("Locket")) {
             camera_roll: "enabled",
             camera_theme: "enabled",
             locket_views: "enabled",
-            //long_captions: "enabled",
+            long_captions: "enabled",
             longer_video: "enabled",
             unlimited_friends: "enabled",
             priority_support: "enabled",
@@ -91,7 +91,7 @@ if (ua.includes("Locket")) {
     // ============================================================
     // 3. CAMERA, VIDEO, FILTERS & UPLOAD QUALITY
     // ============================================================
-    var MY_VIDEO_DURATION = 3.0;
+    var MY_VIDEO_DURATION = 59.0;
     
     var cameraConfig = {
         gold_max_duration: MY_VIDEO_DURATION,
@@ -180,8 +180,8 @@ if (ua.includes("Locket")) {
         max_file_size: "104857600",
         max_upload_bytes: "104857600",
         video_quality_mbps: "0.5",
-        //video_sound_enabled: "true",
-        //microphone_enabled: "true",
+        video_sound_enabled: "true",
+        microphone_enabled: "true",
         camera_microphone_enabled: "true",
         audio_session_deactivation_enabled: "true",
         zoom_enabled: "true",
