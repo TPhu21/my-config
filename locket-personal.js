@@ -43,10 +43,10 @@ if (ua.includes("Locket")) {
             profile_banner: true
         }),
         feature_discovery_popup_config: JSON.stringify({
-            tag: "LOC KET GÔN",
+            tag: "LOCKET GOLD",
             tag_gradient: true,
             tag_style: "gold_gradient",
-            title: "Tran Thien Phu",
+            title: "Phu 18tuoi",
             feature_set: [
                 {
                     title: "Success...",
