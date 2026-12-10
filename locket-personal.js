@@ -560,6 +560,14 @@ if (ua.includes("Locket")) {
                                             }
                                     },
                                     {
+                                        "overlay_id": "caption:dia_chi_thienphu",
+                                        "source": "remote",
+                                        "caption": {
+                                            "type": "location",
+                                            "text": "66b Nguyễn Sỹ Sách, P. 15, Tân Bình"
+                                        }
+                                    },
+                                    {
                                             "overlay_id": "caption:Hieon",
                                             "source": "remote",
                                             "caption": {
