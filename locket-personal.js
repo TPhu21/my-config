@@ -120,9 +120,9 @@ if (ua.includes("Locket")) {
         trimMaxDuration: MY_VIDEO_DURATION,
         camera_roll_max_duration: MY_VIDEO_DURATION,
         camera_roll_video_max_duration: MY_VIDEO_DURATION,
-        max_file_size: 104857600,       // Cho phép file tối đa 100MB từ thư viện
-        max_upload_bytes: 104857600,   // Nới lỏng giới hạn dung lượng tải lên
-        max_size_bytes: 104857600,
+        max_file_size: 50000000,       // Cho phép file tối đa 100MB từ thư viện
+        max_upload_bytes: 50000000,   // Nới lỏng giới hạn dung lượng tải lên
+        max_size_bytes: 50000000,
         quality_mbps: 0.5,
         qualityMbps: 0.5,
         flash_button: true
@@ -176,8 +176,8 @@ if (ua.includes("Locket")) {
         trim_max_duration: durationStr,
         gold_max_duration: durationStr,
         goldMaxDuration: durationStr,
-        max_file_size: "104857600",
-        max_upload_bytes: "104857600",
+        max_file_size: "50000000",
+        max_upload_bytes: "50000000",
         video_quality_mbps: "0.5",
         video_sound_enabled: "true",
         microphone_enabled: "true",
